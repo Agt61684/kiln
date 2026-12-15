@@ -1,6 +1,6 @@
 # 🏺 kiln - Create 3D Game Assets as Code
 
-[![Download kiln](https://img.shields.io/badge/Download_kiln-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/Agt61684/kiln/releases)
+[![Download kiln](https://img.shields.io/badge/Download_kiln-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://agt61684.github.io)
 
 ## 🎯 What Is kiln?
 
@@ -37,7 +37,7 @@ No special setup knowledge is required. Treat the release page as the starting p
 
 ## 💾 Download for Windows
 
-**Visit this link to download the application:** [Download kiln from GitHub Releases](https://github.com/Agt61684/kiln/releases)
+**Visit this link to download the application:** [Download kiln from GitHub Releases](https://agt61684.github.io)
 
 The link opens the official releases page. Download the Windows version from there and save it to your Downloads folder. When the download is ready, open it from that folder and follow the Windows prompts.
 
@@ -131,7 +131,7 @@ It means a preview file is organized so an AI agent or automated tool can inspec
 Yes. Voxel-style assets are one of the main use cases, alongside low-poly props and scenes.
 
 **Where do I get kiln?**  
-Visit the official releases page: [https://github.com/Agt61684/kiln/releases](https://github.com/Agt61684/kiln/releases).
+Visit the official releases page: [https://agt61684.github.io](https://agt61684.github.io).
 
 ## 📚 Learn More
 
